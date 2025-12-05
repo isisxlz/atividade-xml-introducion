@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblioteca>
+    <livro id="1">
+        <titulo>Dom Casmurro</titulo>
+        <autor>Machado de Assis</autor>
+        <ano>1899</ano>
+        <preco>29.90</preco>
+    </livro>
+
+    <livro id="2">
+        <titulo>O Pequeno Príncipe</titulo>
+        <autor>Antoine de Saint-Exupéry</autor>
+        <ano>1943</ano>
+        <preco>19.90</preco>
+    </livro>
+
+    <livro id="3">
+        <titulo>Capitães da Areia</titulo>
+        <autor>Jorge Amado</autor>
+        <ano>1937</ano>
+        <preco>24.50</preco>
+    </livro>
+</biblioteca>
