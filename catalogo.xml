@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<loja>
+    <movel>
+        <nome>Mesa</nome>
+        <preco>1290.00</preco>
+        <material>Madeira maciça</material>
+        <cor>Marrom claro</cor>
+    </movel>
 
-<biblioteca>
-    <livro id="1">
-        <titulo>Dom Casmurro</titulo>
-        <autor>Machado de Assis</autor>
-        <ano>1899</ano>
-        <preco>29.90</preco>
-    </livro>
+    <movel>
+        <nome>Sofá</nome>
+        <preco>2590.00</preco>
+        <material>Tecido linho</material>
+        <lugares>3</lugares>
+        <cor>Cinza<cor>
+    </movel>
 
-    <livro id="2">
-        <titulo>O Pequeno Príncipe</titulo>
-        <autor>Antoine de Saint-Exupéry</autor>
-        <ano>1943</ano>
-        <preco>19.90</preco>
-    </livro>
-
-    <livro id="3">
-        <titulo>Capitães da Areia</titulo>
-        <autor>Jorge Amado</autor>
-        <ano>1937</ano>
-        <preco>24.50</preco>
-    </livro>
-</biblioteca>
+    <movel>
+        <nome>Armário</nome>
+        <preco>1780.00</preco>
+        <material>MDF Branco</material>
+        <portas>2</portas>
+        <cor>Branca</cor>
+    </movel>
+</loja>
